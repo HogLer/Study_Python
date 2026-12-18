@@ -1,6 +1,6 @@
 import datetime
-current_year = datetime.datetime.now().year # визначення теперешьного року
-while True: # перевірка введених даних
+current_year = datetime.datetime.now().year
+while True: 
     try:
         birth_year = int(input("Введіть рік вашого народження: "))
         if birth_year<1900 or birth_year>= current_year:
